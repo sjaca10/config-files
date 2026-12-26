@@ -1,6 +1,9 @@
 # Requires Oh-my-ZSH `sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
 # Requires zsh-wakatime https://github.com/wbingli/zsh-wakatime
 
+# To Review: https://github.com/romkatv/powerlevel10k
+
+
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 export ZSH="$HOME/.oh-my-zsh"
@@ -21,6 +24,11 @@ plugins=(
   fzf
   git
   macos
+  node
+  pyenv
+  vscode
+  zsh-autosuggestions
+  zsh-syntax-highlighting
   zsh-wakatime
 )
 
@@ -29,7 +37,8 @@ export ZSH_WAKATIME_PROJECT_DETECTION=true
 # Personal
 
 ## Personal Aliases
-alias gff="git fetch --all --prune --tags --verbose"
-alias ws="cd ~/workspace"
 alias claude-personal='CLAUDE_CONFIG_DIR=~/.claude-personal /Users/javier.cervantes/.local/bin/claude'
 alias claude="echo 'Use specific commands: claude-personal'"
+alias gff="git fetch --all --prune --tags --verbose"
+alias pyserver="python -m http.server 10000"
+alias ws="cd ~/workspace"
